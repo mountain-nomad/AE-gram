@@ -118,7 +118,8 @@ serialized sizes.
 * x stays strictly ordered at every precision. Minimum segment width:
   1/255 for uint8, `1/255 - 2^-11` for float16, `1/255 - 2^-23` for float32.
 * The loader validates stored knots and never repairs them.
-* `uint8` is the memory-efficient candidate: half the shape bytes of float32.
+* `uint8` is the memory-efficient candidate: 4 shape bytes per non-empty
+  bucket, vs 8 for float16 and 16 for float32.
   On the synthetic test set, `aegram-v1` scores gm_p95 6.65 with uint8 vs
   6.51 with float32.
 * Layout:

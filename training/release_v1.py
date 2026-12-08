@@ -42,7 +42,8 @@ SCOPE = (
 PRECISION = {
     "supported": ["float32", "float16", "uint8"],
     "note": "knots are stored at the histogram's param_dtype; the encoder itself runs in float64. uint8 is the "
-            "memory-efficient candidate (half the shape bytes of float32; small accuracy cost on test v1).",
+            "memory-efficient candidate (4 shape bytes per non-empty bucket vs 8 for float16 and 16 for float32; "
+            "small accuracy cost on test v1).",
 }
 OBJECTIVE = (
     "Training objective (denoising: targets are population CDFs of the bucket): grid hybrid loss "

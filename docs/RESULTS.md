@@ -18,7 +18,8 @@
 
 * Knot storage: float32, float16 and uint8 are all supported. uint8 is the
   memory-efficient candidate: on test v1, aegram-v1 scores 6.65 with uint8
-  vs 6.51 with float32, at half the shape bytes.
+  vs 6.51 with float32. It stores 4 shape bytes per non-empty bucket, vs 8 for
+  float16 and 16 for float32.
 * Selection used validation only. No architecture or hyperparameter was
   changed after the test results.
 * Export: `python -m training.release_v1`. Each manifest records validation
