@@ -1,7 +1,7 @@
 {
  "name": "aegram-v1",
  "format_version": 1,
- "created": "2026-12-08T19:51:52+00:00",
+ "created": "2026-12-08T19:58:31+00:00",
  "encoder_type": "quantile_residual",
  "architecture": {
   "type": "mlp",
@@ -69,7 +69,7 @@
   "config_hash": "971998b5284eded1",
   "best_epoch": 40,
   "train_seconds": 339.1542112827301,
-  "git_commit": "05e8639561a60e7656a7a971a4a9c64d6c89e090",
+  "git_commit": "5626637341eac191b0adb423d79329c4341dcf84",
   "data": "synthetic only (training/datagen)"
  },
  "validation": {
@@ -106,7 +106,7 @@
    "float16",
    "uint8"
   ],
-  "note": "knots are stored at the histogram's param_dtype; the encoder itself runs in float64. uint8 is the memory-efficient candidate (half the shape bytes of float32; small accuracy cost on test v1)."
+  "note": "knots are stored at the histogram's param_dtype; the encoder itself runs in float64. uint8 is the memory-efficient candidate (4 shape bytes per non-empty bucket vs 8 for float16 and 16 for float32; small accuracy cost on test v1)."
  },
  "training_objective": "Training objective (denoising: targets are population CDFs of the bucket): grid hybrid loss (L1 on the 129-point target grid + 0.3 * Huber log-ratio surrogate on grid ranges) + data-anchored terms (16 population values per bucket, inclusive/exclusive shares, one-sided and pairwise ranges; weight 1) + 0.03 * L1 correction penalty (x-corrections weighted by 1 + 10 J). Epoch selected on the validation end-to-end q-error (gm_p95) behind the router tau_j = 0.5, m_min = 2. Differs from the DirectFit baseline, which minimizes the grid hybrid objective per bucket against the sample (or full-data) ECDF, without data anchors, population targets or a correction penalty.",
  "selection": {
