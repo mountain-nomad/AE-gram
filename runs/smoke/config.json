@@ -1,0 +1,26 @@
+{
+ "name": "smoke",
+ "corpus": "corpus/smoke",
+ "corpus_seed": 1,
+ "n_train": 10000,
+ "val_corpus": "corpus/smoke",
+ "n_val": 2000,
+ "valset": "corpus/valset_smoke.pkl",
+ "valset_seeds": [
+  0
+ ],
+ "exclude": [],
+ "hidden": [
+  64,
+  64
+ ],
+ "lam": 0.3,
+ "target": "population",
+ "raw_n": false,
+ "lr": 0.003,
+ "batch": 256,
+ "epochs": 3,
+ "patience": 3,
+ "seed": 0,
+ "threads": 6
+}

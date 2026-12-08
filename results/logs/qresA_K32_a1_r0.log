@@ -1,0 +1,24 @@
+data: train=100000 val=20000 valset_items=168 (5s)
+epoch 0 (quantile) val_e2e gm_p95=3.2698 pooled_p95=2.978
+epoch 1 loss=0.32462 val_l1=0.06418 val_range=0.2575 corr=1.5989 anc=0.1605 e2e gm_p95=4.5931 pooled_p95=3.982 p99=223.44 (126s)
+epoch 2 loss=0.29872 val_l1=0.05887 val_range=0.2404 corr=1.4828 anc=0.1479 e2e gm_p95=4.4009 pooled_p95=3.188 p99=154.16 (56s)
+epoch 3 loss=0.29973 val_l1=0.06083 val_range=0.2400 corr=1.7119 anc=0.1560 e2e gm_p95=4.4499 pooled_p95=3.669 p99=178.46 (13s)
+epoch 4 loss=0.29062 val_l1=0.05762 val_range=0.2129 corr=0.9807 anc=0.1469 e2e gm_p95=4.2280 pooled_p95=3.305 p99=145.00 (68s)
+epoch 5 loss=0.28635 val_l1=0.05987 val_range=0.2296 corr=1.2411 anc=0.1559 e2e gm_p95=4.4980 pooled_p95=3.602 p99=225.43 (39s)
+epoch 6 loss=0.31455 val_l1=0.05802 val_range=0.2332 corr=1.3564 anc=0.1487 e2e gm_p95=4.2144 pooled_p95=3.374 p99=162.55 (4s)
+epoch 7 loss=0.29513 val_l1=0.06119 val_range=0.2470 corr=1.2420 anc=0.1565 e2e gm_p95=5.1236 pooled_p95=3.585 p99=309.94 (13s)
+epoch 8 loss=0.27997 val_l1=0.05565 val_range=0.2061 corr=0.9779 anc=0.1443 e2e gm_p95=4.7677 pooled_p95=3.069 p99=208.38 (52s)
+{
+ "best": {
+  "gm_p95": 3.269772071451597,
+  "epoch": 0
+ },
+ "baseline_epoch0": {
+  "gm_p95": 3.269772071451597,
+  "gm_p99": 12.656515620788293,
+  "pooled_p50": 1.0266226075093283,
+  "pooled_p95": 2.978444011072614,
+  "pooled_p99": 39.45297678895852,
+  "mean_log_q": 0.23069979955234607
+ }
+}

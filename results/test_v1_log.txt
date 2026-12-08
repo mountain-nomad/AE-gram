@@ -1,0 +1,10 @@
+ew: 3s
+quantile: 4s
+enc:free128=runs/res_K128_M513: 10s
+routed:free128=runs/res_K128_M513:0.5:2:None:None: 10s
+shrink:0.1: 3s
+ew_bytes: 34s
+quantile@u8: 3s
+ew_bytes@u8: 25s
+directfit: 682s
+directfit_full: 520s

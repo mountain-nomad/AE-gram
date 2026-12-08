@@ -1,0 +1,29 @@
+  corpus/smoke/shard_s1_0000.npz (1/2, 8s)
+  corpus/smoke/shard_s1_0001.npz (2/2, 9s)
+data: train=10000 val=2000 valset_items=84 (2s)
+epoch 0 (uniform) val_e2e gm_p95=8.9103 pooled_p95=15.287
+/home/nbaktygali/AE-gram/training/train.py:108: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  tl += float(loss) * len(idx)
+epoch 1 loss=0.21679 val_l1=0.07548 val_range=0.2196 e2e gm_p95=6.8638 pooled_p95=9.214 p99=581.38 (1s) *
+epoch 2 loss=0.18260 val_l1=0.06455 val_range=0.2001 e2e gm_p95=6.5476 pooled_p95=8.277 p99=519.08 (1s) *
+epoch 3 loss=0.16919 val_l1=0.06203 val_range=0.1908 e2e gm_p95=6.5767 pooled_p95=7.917 p99=455.36 (1s)
+{
+ "best": {
+  "gm_p95": 6.547622722225039,
+  "epoch": 2,
+  "gm_p99": 20.764948583844763,
+  "pooled_p50": 1.0313883712834397,
+  "pooled_p95": 8.277403432581574,
+  "pooled_p99": 519.08496231035,
+  "mean_log_q": 0.36904495366663376
+ },
+ "baseline_uniform": {
+  "gm_p95": 8.910318089719308,
+  "gm_p99": 25.95458646417337,
+  "pooled_p50": 1.0390137443843743,
+  "pooled_p95": 15.286988703356124,
+  "pooled_p99": 1210.233103783031,
+  "mean_log_q": 0.44282117229339
+ }
+}

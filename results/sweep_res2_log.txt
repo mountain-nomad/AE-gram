@@ -1,0 +1,122 @@
+[K64 M129] data: train=100000 val=20000 valset_items=168 (3s)
+[K64 M129] epoch 0 (uniform) val_e2e gm_p95=6.0803 pooled_p95=6.891
+[K64 M129] epoch 1 loss=0.15879 val_l1=0.06107 val_range=0.2299 e2e gm_p95=4.4897 pooled_p95=3.948 p99=189.00 (3s) *
+[K64 M129] epoch 2 loss=0.12785 val_l1=0.05862 val_range=0.2167 e2e gm_p95=4.4979 pooled_p95=3.915 p99=170.09 (5s)
+[K64 M129] epoch 3 loss=0.13159 val_l1=0.05881 val_range=0.2197 e2e gm_p95=5.1093 pooled_p95=4.000 p99=275.29 (5s)
+[K64 M129] epoch 4 loss=0.12354 val_l1=0.05701 val_range=0.2056 e2e gm_p95=4.2922 pooled_p95=3.612 p99=146.52 (6s) *
+[K64 M129] epoch 5 loss=0.12343 val_l1=0.05836 val_range=0.2150 e2e gm_p95=4.6147 pooled_p95=3.715 p99=181.41 (7s)
+[K64 M129] epoch 6 loss=0.12730 val_l1=0.05729 val_range=0.2132 e2e gm_p95=4.4477 pooled_p95=3.688 p99=149.19 (4s)
+[K64 M129] epoch 7 loss=0.12276 val_l1=0.05633 val_range=0.2035 e2e gm_p95=4.3999 pooled_p95=3.701 p99=148.31 (6s)
+[K64 M129] epoch 8 loss=0.11988 val_l1=0.05520 val_range=0.1989 e2e gm_p95=4.3855 pooled_p95=3.450 p99=145.32 (6s)
+[K64 M129] epoch 9 loss=0.11926 val_l1=0.05525 val_range=0.1987 e2e gm_p95=4.2430 pooled_p95=3.478 p99=146.14 (4s) *
+[K64 M129] epoch 10 loss=0.11435 val_l1=0.05602 val_range=0.2013 e2e gm_p95=4.1939 pooled_p95=3.450 p99=127.55 (9s) *
+[K64 M129] epoch 11 loss=0.11360 val_l1=0.05493 val_range=0.1939 e2e gm_p95=4.1830 pooled_p95=3.486 p99=134.33 (6s) *
+[K64 M129] epoch 12 loss=0.11475 val_l1=0.05557 val_range=0.1937 e2e gm_p95=4.4543 pooled_p95=3.611 p99=190.67 (5s)
+[K64 M129] epoch 13 loss=0.11401 val_l1=0.05655 val_range=0.2127 e2e gm_p95=4.8423 pooled_p95=3.677 p99=246.00 (6s)
+[K64 M129] epoch 14 loss=0.11485 val_l1=0.06182 val_range=0.2257 e2e gm_p95=5.0011 pooled_p95=4.102 p99=335.00 (5s)
+[K64 M129] epoch 15 loss=0.11548 val_l1=0.05406 val_range=0.1893 e2e gm_p95=4.2100 pooled_p95=3.390 p99=142.00 (5s)
+[K64 M129] epoch 16 loss=0.11125 val_l1=0.05492 val_range=0.1931 e2e gm_p95=4.4914 pooled_p95=3.681 p99=172.96 (6s)
+[K64 M129] epoch 17 loss=0.11462 val_l1=0.05488 val_range=0.1926 e2e gm_p95=4.5788 pooled_p95=3.570 p99=175.42 (5s)
+[K64 M129] epoch 18 loss=0.11067 val_l1=0.05596 val_range=0.1935 e2e gm_p95=4.9874 pooled_p95=3.871 p99=231.56 (7s)
+[K64 M129] epoch 19 loss=0.10974 val_l1=0.05389 val_range=0.1885 e2e gm_p95=4.8389 pooled_p95=3.604 p99=214.89 (6s)
+[K32 M513] data: train=100000 val=20000 valset_items=168 (5s)
+[K32 M513] epoch 0 (uniform) val_e2e gm_p95=6.0803 pooled_p95=6.891
+[K32 M513] epoch 1 loss=0.15921 val_l1=0.06042 val_range=0.2308 e2e gm_p95=4.7674 pooled_p95=3.984 p99=255.53 (8s) *
+[K32 M513] epoch 2 loss=0.12843 val_l1=0.06047 val_range=0.2346 e2e gm_p95=4.9599 pooled_p95=4.000 p99=266.01 (9s)
+[K32 M513] epoch 3 loss=0.12487 val_l1=0.05735 val_range=0.2169 e2e gm_p95=4.5501 pooled_p95=3.577 p99=205.01 (8s) *
+[K32 M513] epoch 4 loss=0.12374 val_l1=0.05738 val_range=0.2146 e2e gm_p95=4.2902 pooled_p95=3.692 p99=168.64 (7s) *
+[K32 M513] epoch 5 loss=0.12040 val_l1=0.05752 val_range=0.2148 e2e gm_p95=4.7541 pooled_p95=3.732 p99=205.54 (10s)
+[K32 M513] epoch 6 loss=0.11900 val_l1=0.05537 val_range=0.2035 e2e gm_p95=4.1585 pooled_p95=3.419 p99=141.72 (10s) *
+[K32 M513] epoch 7 loss=0.12223 val_l1=0.05710 val_range=0.2110 e2e gm_p95=4.5004 pooled_p95=3.860 p99=160.51 (9s)
+[K32 M513] epoch 8 loss=0.12033 val_l1=0.05857 val_range=0.2194 e2e gm_p95=4.8719 pooled_p95=4.000 p99=235.57 (9s)
+[K32 M513] epoch 9 loss=0.11793 val_l1=0.05582 val_range=0.2025 e2e gm_p95=4.5120 pooled_p95=3.685 p99=188.69 (7s)
+[K32 M513] epoch 10 loss=0.11555 val_l1=0.05498 val_range=0.2011 e2e gm_p95=4.1628 pooled_p95=3.462 p99=153.00 (9s)
+[K32 M513] epoch 11 loss=0.11773 val_l1=0.05566 val_range=0.2002 e2e gm_p95=4.6816 pooled_p95=3.635 p99=233.80 (8s)
+[K32 M513] epoch 12 loss=0.11519 val_l1=0.05430 val_range=0.1971 e2e gm_p95=4.2620 pooled_p95=3.411 p99=162.12 (9s)
+[K32 M513] epoch 13 loss=0.11389 val_l1=0.05399 val_range=0.1938 e2e gm_p95=4.3168 pooled_p95=3.372 p99=162.74 (9s)
+[K32 M513] epoch 14 loss=0.11806 val_l1=0.05617 val_range=0.2101 e2e gm_p95=4.9988 pooled_p95=3.822 p99=224.01 (10s)
+[K128 M513] data: train=100000 val=20000 valset_items=168 (5s)
+[K128 M513] epoch 0 (uniform) val_e2e gm_p95=6.0803 pooled_p95=6.891
+[K128 M513] epoch 1 loss=0.16136 val_l1=0.06059 val_range=0.2349 e2e gm_p95=4.7312 pooled_p95=4.000 p99=253.01 (9s) *
+[K128 M513] epoch 2 loss=0.13053 val_l1=0.05833 val_range=0.2191 e2e gm_p95=4.3670 pooled_p95=3.621 p99=152.39 (13s) *
+[K128 M513] epoch 3 loss=0.12482 val_l1=0.05856 val_range=0.2141 e2e gm_p95=4.5844 pooled_p95=3.747 p99=208.00 (11s)
+[K128 M513] epoch 4 loss=0.12231 val_l1=0.05732 val_range=0.2156 e2e gm_p95=5.6784 pooled_p95=3.933 p99=409.58 (13s)
+[K128 M513] epoch 5 loss=0.12173 val_l1=0.05733 val_range=0.2179 e2e gm_p95=6.8790 pooled_p95=4.000 p99=1313.91 (11s)
+[K128 M513] epoch 6 loss=0.12473 val_l1=0.05619 val_range=0.2096 e2e gm_p95=4.4485 pooled_p95=3.536 p99=171.00 (12s)
+[K128 M513] epoch 7 loss=0.11901 val_l1=0.05506 val_range=0.2018 e2e gm_p95=4.4762 pooled_p95=3.460 p99=173.18 (10s)
+[K128 M513] epoch 8 loss=0.12429 val_l1=0.05519 val_range=0.2033 e2e gm_p95=4.6427 pooled_p95=3.586 p99=194.00 (10s)
+[K128 M513] epoch 9 loss=0.11624 val_l1=0.05484 val_range=0.1976 e2e gm_p95=4.4701 pooled_p95=3.379 p99=151.69 (8s)
+[K128 M513] epoch 10 loss=0.11490 val_l1=0.05471 val_range=0.1987 e2e gm_p95=4.3217 pooled_p95=3.383 p99=153.09 (11s) *
+[K128 M513] epoch 11 loss=0.11497 val_l1=0.05745 val_range=0.2097 e2e gm_p95=4.3235 pooled_p95=3.602 p99=152.85 (11s)
+[K128 M513] epoch 12 loss=0.11658 val_l1=0.05591 val_range=0.2045 e2e gm_p95=4.4739 pooled_p95=3.667 p99=170.74 (11s)
+[K128 M513] epoch 13 loss=0.12276 val_l1=0.05533 val_range=0.2013 e2e gm_p95=4.9904 pooled_p95=3.692 p99=299.48 (9s)
+[K128 M513] epoch 14 loss=0.11835 val_l1=0.05710 val_range=0.2200 e2e gm_p95=5.0221 pooled_p95=3.907 p99=309.00 (11s)
+[K128 M513] epoch 15 loss=0.11413 val_l1=0.05504 val_range=0.1946 e2e gm_p95=4.8844 pooled_p95=3.567 p99=255.53 (12s)
+[K128 M513] epoch 16 loss=0.11541 val_l1=0.05504 val_range=0.1959 e2e gm_p95=4.3688 pooled_p95=3.462 p99=187.98 (12s)
+[K128 M513] epoch 17 loss=0.11504 val_l1=0.05540 val_range=0.1981 e2e gm_p95=4.7568 pooled_p95=3.854 p99=219.84 (11s)
+[K128 M513] epoch 18 loss=0.11309 val_l1=0.05352 val_range=0.1911 e2e gm_p95=4.0554 pooled_p95=3.254 p99=129.60 (9s) *
+[K128 M513] epoch 19 loss=0.11072 val_l1=0.05414 val_range=0.1943 e2e gm_p95=4.1457 pooled_p95=3.281 p99=135.08 (9s)
+[K128 M513] epoch 20 loss=0.11070 val_l1=0.05416 val_range=0.1927 e2e gm_p95=4.1730 pooled_p95=3.314 p99=140.07 (12s)
+[K128 M513] epoch 21 loss=0.11115 val_l1=0.05531 val_range=0.1984 e2e gm_p95=5.7117 pooled_p95=4.000 p99=522.49 (12s)
+[K128 M513] epoch 22 loss=0.11571 val_l1=0.05430 val_range=0.1949 e2e gm_p95=4.2030 pooled_p95=3.390 p99=159.36 (14s)
+[K128 M513] epoch 23 loss=0.11285 val_l1=0.05429 val_range=0.1933 e2e gm_p95=4.1679 pooled_p95=3.339 p99=160.97 (18s)
+[K128 M513] epoch 24 loss=0.11008 val_l1=0.05310 val_range=0.1861 e2e gm_p95=4.0751 pooled_p95=3.228 p99=133.30 (12s)
+[K128 M513] epoch 25 loss=0.10875 val_l1=0.05299 val_range=0.1863 e2e gm_p95=4.0131 pooled_p95=3.197 p99=136.14 (9s) *
+[K128 M513] epoch 26 loss=0.10927 val_l1=0.05316 val_range=0.1840 e2e gm_p95=4.0110 pooled_p95=3.224 p99=129.11 (12s) *
+[K128 M513] epoch 27 loss=0.10715 val_l1=0.05358 val_range=0.1928 e2e gm_p95=4.0465 pooled_p95=3.233 p99=122.29 (10s)
+[K128 M513] epoch 28 loss=0.10762 val_l1=0.05282 val_range=0.1817 e2e gm_p95=3.9577 pooled_p95=3.132 p99=125.00 (10s) *
+[K128 M513] epoch 29 loss=0.10638 val_l1=0.05254 val_range=0.1807 e2e gm_p95=4.0016 pooled_p95=3.172 p99=123.80 (11s)
+[K128 M513] epoch 30 loss=0.10608 val_l1=0.05262 val_range=0.1804 e2e gm_p95=3.9416 pooled_p95=3.124 p99=113.36 (10s) *
+[K128 M513] epoch 31 loss=0.10557 val_l1=0.05240 val_range=0.1806 e2e gm_p95=3.9102 pooled_p95=3.074 p99=115.63 (12s) *
+[K128 M513] epoch 32 loss=0.10543 val_l1=0.05277 val_range=0.1798 e2e gm_p95=4.0243 pooled_p95=3.243 p99=116.00 (8s)
+[K128 M513] epoch 33 loss=0.10524 val_l1=0.05237 val_range=0.1792 e2e gm_p95=4.0116 pooled_p95=3.087 p99=117.00 (9s)
+[K128 M513] epoch 34 loss=0.10492 val_l1=0.05230 val_range=0.1797 e2e gm_p95=4.1927 pooled_p95=3.129 p99=134.00 (11s)
+[K128 M513] epoch 35 loss=0.10568 val_l1=0.05352 val_range=0.1811 e2e gm_p95=4.1872 pooled_p95=3.362 p99=153.00 (9s)
+[K128 M513] epoch 36 loss=0.10518 val_l1=0.05238 val_range=0.1789 e2e gm_p95=3.9585 pooled_p95=3.119 p99=125.99 (9s)
+[K128 M513] epoch 37 loss=0.10469 val_l1=0.05287 val_range=0.1803 e2e gm_p95=4.5978 pooled_p95=3.451 p99=162.00 (9s)
+[K128 M513] epoch 38 loss=0.10468 val_l1=0.05230 val_range=0.1778 e2e gm_p95=3.9204 pooled_p95=3.083 p99=114.00 (12s)
+[K128 M513] epoch 39 loss=0.10407 val_l1=0.05221 val_range=0.1783 e2e gm_p95=3.8979 pooled_p95=3.058 p99=113.02 (11s) *
+[K128 M513] epoch 40 loss=0.10423 val_l1=0.05218 val_range=0.1775 e2e gm_p95=3.9238 pooled_p95=3.073 p99=114.97 (10s)
+[K256 M513] data: train=100000 val=20000 valset_items=168 (7s)
+[K256 M513] epoch 0 (uniform) val_e2e gm_p95=6.0803 pooled_p95=6.891
+[K256 M513] epoch 1 loss=0.16488 val_l1=0.06019 val_range=0.2373 e2e gm_p95=4.4311 pooled_p95=3.859 p99=186.05 (14s) *
+[K256 M513] epoch 2 loss=0.13780 val_l1=0.06047 val_range=0.2302 e2e gm_p95=4.4020 pooled_p95=3.955 p99=152.47 (13s) *
+[K256 M513] epoch 3 loss=0.13453 val_l1=0.06498 val_range=0.2509 e2e gm_p95=4.8179 pooled_p95=4.167 p99=279.34 (14s)
+[K256 M513] epoch 4 loss=0.12661 val_l1=0.05670 val_range=0.2107 e2e gm_p95=4.1418 pooled_p95=3.463 p99=139.90 (12s) *
+[K256 M513] epoch 5 loss=0.12079 val_l1=0.05716 val_range=0.2191 e2e gm_p95=4.8638 pooled_p95=3.657 p99=207.00 (13s)
+[K256 M513] epoch 6 loss=0.12000 val_l1=0.05653 val_range=0.2147 e2e gm_p95=4.5833 pooled_p95=3.482 p99=169.92 (14s)
+[K256 M513] epoch 7 loss=0.11861 val_l1=0.05553 val_range=0.2014 e2e gm_p95=4.1271 pooled_p95=3.370 p99=143.16 (15s) *
+[K256 M513] epoch 8 loss=0.11591 val_l1=0.05525 val_range=0.2047 e2e gm_p95=4.6986 pooled_p95=3.554 p99=199.00 (10s)
+[K256 M513] epoch 9 loss=0.11479 val_l1=0.05569 val_range=0.2089 e2e gm_p95=6.5993 pooled_p95=3.714 p99=2340.00 (13s)
+[K256 M513] epoch 10 loss=0.11779 val_l1=0.05668 val_range=0.2067 e2e gm_p95=4.5183 pooled_p95=3.735 p99=192.34 (14s)
+[K256 M513] epoch 11 loss=0.13505 val_l1=0.05805 val_range=0.2203 e2e gm_p95=4.3975 pooled_p95=3.675 p99=152.15 (11s)
+[K256 M513] epoch 12 loss=0.13179 val_l1=0.05714 val_range=0.2146 e2e gm_p95=4.6422 pooled_p95=3.752 p99=192.90 (11s)
+[K256 M513] epoch 13 loss=0.12155 val_l1=0.05593 val_range=0.2063 e2e gm_p95=4.8238 pooled_p95=3.656 p99=220.00 (13s)
+[K256 M513] epoch 14 loss=0.11972 val_l1=0.05602 val_range=0.2102 e2e gm_p95=5.8335 pooled_p95=3.726 p99=416.92 (12s)
+[K256 M513] epoch 15 loss=0.12393 val_l1=0.05707 val_range=0.2064 e2e gm_p95=4.6903 pooled_p95=3.625 p99=206.52 (12s)
+[K256 M129] data: train=100000 val=20000 valset_items=168 (5s)
+[K256 M129] epoch 0 (uniform) val_e2e gm_p95=6.0803 pooled_p95=6.891
+[K256 M129] epoch 1 loss=0.16422 val_l1=0.06039 val_range=0.2327 e2e gm_p95=4.6740 pooled_p95=4.000 p99=192.52 (9s) *
+[K256 M129] epoch 2 loss=0.13277 val_l1=0.05805 val_range=0.2145 e2e gm_p95=4.3628 pooled_p95=3.696 p99=179.64 (10s) *
+[K256 M129] epoch 3 loss=0.12497 val_l1=0.05743 val_range=0.2131 e2e gm_p95=5.0591 pooled_p95=3.804 p99=281.42 (10s)
+[K256 M129] epoch 4 loss=0.11935 val_l1=0.05601 val_range=0.2008 e2e gm_p95=4.5390 pooled_p95=3.593 p99=164.00 (11s)
+[K256 M129] epoch 5 loss=0.11784 val_l1=0.05670 val_range=0.2075 e2e gm_p95=4.8383 pooled_p95=3.527 p99=211.52 (10s)
+[K256 M129] epoch 6 loss=0.12071 val_l1=0.05699 val_range=0.2014 e2e gm_p95=4.5867 pooled_p95=3.901 p99=176.56 (8s)
+[K256 M129] epoch 7 loss=0.11969 val_l1=0.05715 val_range=0.2221 e2e gm_p95=4.2541 pooled_p95=3.593 p99=135.00 (11s) *
+[K256 M129] epoch 8 loss=0.11573 val_l1=0.05504 val_range=0.1975 e2e gm_p95=4.4602 pooled_p95=3.601 p99=184.52 (8s)
+[K256 M129] epoch 9 loss=0.11320 val_l1=0.05472 val_range=0.1897 e2e gm_p95=4.2194 pooled_p95=3.415 p99=165.07 (12s) *
+[K256 M129] epoch 10 loss=0.11533 val_l1=0.05503 val_range=0.1974 e2e gm_p95=4.3490 pooled_p95=3.450 p99=149.57 (14s)
+[K256 M129] epoch 11 loss=0.11658 val_l1=0.05528 val_range=0.2004 e2e gm_p95=4.8610 pooled_p95=3.607 p99=222.47 (15s)
+[K256 M129] epoch 12 loss=0.11214 val_l1=0.05358 val_range=0.1871 e2e gm_p95=4.2028 pooled_p95=3.415 p99=149.53 (69s) *
+[K256 M129] epoch 13 loss=0.11045 val_l1=0.05364 val_range=0.1840 e2e gm_p95=4.1019 pooled_p95=3.292 p99=139.06 (14s) *
+[K256 M129] epoch 14 loss=0.11250 val_l1=0.05349 val_range=0.1823 e2e gm_p95=4.8634 pooled_p95=3.634 p99=217.28 (12s)
+[K256 M129] epoch 15 loss=0.10765 val_l1=0.05273 val_range=0.1784 e2e gm_p95=3.8906 pooled_p95=3.183 p99=124.35 (9s) *
+[K256 M129] epoch 16 loss=0.10905 val_l1=0.05345 val_range=0.1869 e2e gm_p95=5.2137 pooled_p95=3.510 p99=258.00 (11s)
+[K256 M129] epoch 17 loss=0.10725 val_l1=0.05393 val_range=0.1826 e2e gm_p95=4.0849 pooled_p95=3.293 p99=142.01 (10s)
+[K256 M129] epoch 18 loss=0.10692 val_l1=0.05252 val_range=0.1766 e2e gm_p95=4.1601 pooled_p95=3.165 p99=143.76 (9s)
+[K256 M129] epoch 19 loss=0.10493 val_l1=0.05380 val_range=0.1816 e2e gm_p95=4.3967 pooled_p95=3.338 p99=145.00 (12s)
+[K256 M129] epoch 20 loss=0.10634 val_l1=0.05458 val_range=0.1925 e2e gm_p95=4.7290 pooled_p95=3.400 p99=194.76 (13s)
+[K256 M129] epoch 21 loss=0.10872 val_l1=0.05355 val_range=0.1807 e2e gm_p95=4.6112 pooled_p95=3.332 p99=171.30 (9s)
+[K256 M129] epoch 22 loss=0.10555 val_l1=0.05221 val_range=0.1737 e2e gm_p95=4.6767 pooled_p95=3.365 p99=196.11 (11s)
+[K256 M129] epoch 23 loss=0.10444 val_l1=0.05244 val_range=0.1760 e2e gm_p95=4.0247 pooled_p95=3.158 p99=120.82 (10s)
+[baseline] directfit-sample {"gm_p95": 3.436524459997927, "gm_p99": 20.65791186436109, "pooled_p50": 1.0210932473486112, "pooled_p95": 2.9193450363936635, "pooled_p99": 72.0, "mean_log_q": 0.23035122715762424}

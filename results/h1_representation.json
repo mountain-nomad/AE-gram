@@ -1,0 +1,361 @@
+{
+ "args": {
+  "N": 200000,
+  "seeds": 3,
+  "queries": 2000,
+  "buckets": [
+   8,
+   16,
+   32,
+   64,
+   128
+  ]
+ },
+ "summary": {
+  "8": {
+   "EW_B": {
+    "bytes_median": 85.0,
+    "colmedian_p50": 1.1037986893771718,
+    "colmedian_p95": 2.4845217182562918,
+    "colmedian_p99": 5.168732412845538,
+    "colgmean_p95": 8.825027259786662
+   },
+   "EW_Bp_float32": {
+    "bytes_median": 213.0,
+    "colmedian_p50": 1.0095453474297347,
+    "colmedian_p95": 1.6955242275782942,
+    "colmedian_p99": 2.974621075584454,
+    "colgmean_p95": 5.329928236893401
+   },
+   "ED_Bp_float32": {
+    "bytes_median": 207.0,
+    "colmedian_p50": 1.0244153994334064,
+    "colmedian_p95": 4.918801256056845,
+    "colmedian_p99": 34.46547647263698,
+    "colgmean_p95": 15.448304908179281
+   },
+   "quantile_float32": {
+    "bytes_median": 213.0,
+    "colmedian_p50": 1.0186116656000705,
+    "colmedian_p95": 1.8206419166555392,
+    "colmedian_p99": 3.76547478781118,
+    "colgmean_p95": 5.451525381785133
+   },
+   "directfit_float32": {
+    "bytes_median": 213.0,
+    "colmedian_p50": 1.0070317416905317,
+    "colmedian_p95": 1.496614808535242,
+    "colmedian_p99": 2.6877024702085324,
+    "colgmean_p95": 4.492671292719027
+   },
+   "EW_Bp_uint8": {
+    "bytes_median": 117.0,
+    "colmedian_p50": 1.0367095678468607,
+    "colmedian_p95": 2.268951717852069,
+    "colmedian_p99": 3.481971338114124,
+    "colgmean_p95": 6.862216580833451
+   },
+   "ED_Bp_uint8": {
+    "bytes_median": 111.0,
+    "colmedian_p50": 1.1430733553800567,
+    "colmedian_p95": 8.363090756081634,
+    "colmedian_p99": 70.17919902533518,
+    "colgmean_p95": 21.765693430924692
+   },
+   "quantile_uint8": {
+    "bytes_median": 117.0,
+    "colmedian_p50": 1.0189845478321722,
+    "colmedian_p95": 1.8206133425254196,
+    "colmedian_p99": 3.7081331042927994,
+    "colgmean_p95": 5.457659359678014
+   },
+   "directfit_uint8": {
+    "bytes_median": 117.0,
+    "colmedian_p50": 1.007092608749177,
+    "colmedian_p95": 1.4933027868889883,
+    "colmedian_p99": 2.6983979524387594,
+    "colgmean_p95": 4.476141332419202
+   },
+   "directfit_vs_EWBp_float32_p95_winrate": 0.47619047619047616,
+   "quantile_vs_EWBp_float32_p95_winrate": 0.23809523809523808,
+   "directfit_vs_EWBp_uint8_p95_winrate": 0.9047619047619048,
+   "quantile_vs_EWBp_uint8_p95_winrate": 0.6666666666666666
+  },
+  "16": {
+   "EW_B": {
+    "bytes_median": 117.0,
+    "colmedian_p50": 1.0367095678468607,
+    "colmedian_p95": 2.0631697008318364,
+    "colmedian_p99": 3.481971338114124,
+    "colgmean_p95": 6.824719715927911
+   },
+   "EW_Bp_float32": {
+    "bytes_median": 373.0,
+    "colmedian_p50": 1.003208977434848,
+    "colmedian_p95": 1.547212560355398,
+    "colmedian_p99": 2.7978257126981525,
+    "colgmean_p95": 4.451275570100536
+   },
+   "ED_Bp_float32": {
+    "bytes_median": 363.0,
+    "colmedian_p50": 1.0080516367104209,
+    "colmedian_p95": 4.642429747954562,
+    "colmedian_p99": 30.017727221773733,
+    "colgmean_p95": 11.557727802769666
+   },
+   "quantile_float32": {
+    "bytes_median": 373.0,
+    "colmedian_p50": 1.0067236545823954,
+    "colmedian_p95": 1.71783490226582,
+    "colmedian_p99": 3.1854727012314408,
+    "colgmean_p95": 4.38939183006043
+   },
+   "directfit_float32": {
+    "bytes_median": 373.0,
+    "colmedian_p50": 1.0030751885557692,
+    "colmedian_p95": 1.448749233635517,
+    "colmedian_p99": 2.6214072150057746,
+    "colgmean_p95": 3.398651176424422
+   },
+   "EW_Bp_uint8": {
+    "bytes_median": 181.0,
+    "colmedian_p50": 1.0146866718752832,
+    "colmedian_p95": 1.7755312547981041,
+    "colmedian_p99": 3.1003992754687477,
+    "colgmean_p95": 5.607917948384319
+   },
+   "ED_Bp_uint8": {
+    "bytes_median": 171.0,
+    "colmedian_p50": 1.0383876297892618,
+    "colmedian_p95": 5.917548134481419,
+    "colmedian_p99": 39.7570556611976,
+    "colgmean_p95": 16.77348572439587
+   },
+   "quantile_uint8": {
+    "bytes_median": 181.0,
+    "colmedian_p50": 1.0071104596694658,
+    "colmedian_p95": 1.7157258024395547,
+    "colmedian_p99": 3.1718043455712435,
+    "colgmean_p95": 4.576408104005742
+   },
+   "directfit_uint8": {
+    "bytes_median": 181.0,
+    "colmedian_p50": 1.0032207791027157,
+    "colmedian_p95": 1.4503254058778434,
+    "colmedian_p99": 2.614683114907484,
+    "colgmean_p95": 3.447363787553321
+   },
+   "directfit_vs_EWBp_float32_p95_winrate": 0.7142857142857143,
+   "quantile_vs_EWBp_float32_p95_winrate": 0.3333333333333333,
+   "directfit_vs_EWBp_uint8_p95_winrate": 0.8571428571428571,
+   "quantile_vs_EWBp_uint8_p95_winrate": 0.6428571428571429
+  },
+  "32": {
+   "EW_B": {
+    "bytes_median": 181.0,
+    "colmedian_p50": 1.0107083490620727,
+    "colmedian_p95": 1.6850123342748344,
+    "colmedian_p99": 3.0709947378286673,
+    "colgmean_p95": 5.480909392998001
+   },
+   "EW_Bp_float32": {
+    "bytes_median": 693.0,
+    "colmedian_p50": 1.001344274021891,
+    "colmedian_p95": 1.4382673275649989,
+    "colmedian_p99": 2.490527694878622,
+    "colgmean_p95": 3.9225152960155736
+   },
+   "ED_Bp_float32": {
+    "bytes_median": 687.0,
+    "colmedian_p50": 1.0029554419618023,
+    "colmedian_p95": 2.922884916253836,
+    "colmedian_p99": 15.584567834227007,
+    "colgmean_p95": 8.740512418101517
+   },
+   "quantile_float32": {
+    "bytes_median": 693.0,
+    "colmedian_p50": 1.0025379070107292,
+    "colmedian_p95": 1.5694230484024554,
+    "colmedian_p99": 2.786265030337157,
+    "colgmean_p95": 3.5089289149091853
+   },
+   "directfit_float32": {
+    "bytes_median": 693.0,
+    "colmedian_p50": 1.0014268654044196,
+    "colmedian_p95": 1.4332469406994606,
+    "colmedian_p99": 2.458335801727028,
+    "colgmean_p95": 2.834676212201402
+   },
+   "EW_Bp_uint8": {
+    "bytes_median": 309.0,
+    "colmedian_p50": 1.0040844954892416,
+    "colmedian_p95": 1.5879523167147709,
+    "colmedian_p99": 2.7461981100463033,
+    "colgmean_p95": 4.666254921868697
+   },
+   "ED_Bp_uint8": {
+    "bytes_median": 303.0,
+    "colmedian_p50": 1.0120512492721276,
+    "colmedian_p95": 4.445284950511175,
+    "colmedian_p99": 27.75776516689014,
+    "colgmean_p95": 12.470901530307804
+   },
+   "quantile_uint8": {
+    "bytes_median": 309.0,
+    "colmedian_p50": 1.0025722846800107,
+    "colmedian_p95": 1.563716334138649,
+    "colmedian_p99": 2.780297610281112,
+    "colgmean_p95": 3.781010975751131
+   },
+   "directfit_uint8": {
+    "bytes_median": 309.0,
+    "colmedian_p50": 1.0014773603734564,
+    "colmedian_p95": 1.4286689081991075,
+    "colmedian_p99": 2.450171677642638,
+    "colgmean_p95": 2.869436238370524
+   },
+   "directfit_vs_EWBp_float32_p95_winrate": 0.6666666666666666,
+   "quantile_vs_EWBp_float32_p95_winrate": 0.40476190476190477,
+   "directfit_vs_EWBp_uint8_p95_winrate": 0.8571428571428571,
+   "quantile_vs_EWBp_uint8_p95_winrate": 0.8095238095238095
+  },
+  "64": {
+   "EW_B": {
+    "bytes_median": 309.0,
+    "colmedian_p50": 1.0040844954892416,
+    "colmedian_p95": 1.566522547803827,
+    "colmedian_p99": 2.7753740977770938,
+    "colgmean_p95": 4.5572963964462
+   },
+   "EW_Bp_float32": {
+    "bytes_median": 1317.0,
+    "colmedian_p50": 1.0007058061255556,
+    "colmedian_p95": 1.413533239090924,
+    "colmedian_p99": 2.4519781652528607,
+    "colgmean_p95": 3.4835852903560545
+   },
+   "ED_Bp_float32": {
+    "bytes_median": 1311.0,
+    "colmedian_p50": 1.0013787464578718,
+    "colmedian_p95": 2.1398365343296533,
+    "colmedian_p99": 11.275278925862956,
+    "colgmean_p95": 7.074715243258136
+   },
+   "quantile_float32": {
+    "bytes_median": 1317.0,
+    "colmedian_p50": 1.0012376650461836,
+    "colmedian_p95": 1.4357345422549002,
+    "colmedian_p99": 2.6077408162654696,
+    "colgmean_p95": 2.976743438241928
+   },
+   "directfit_float32": {
+    "bytes_median": 1317.0,
+    "colmedian_p50": 1.0005620420457975,
+    "colmedian_p95": 1.3873511035804942,
+    "colmedian_p99": 2.286035618001157,
+    "colgmean_p95": 2.651530265784805
+   },
+   "EW_Bp_uint8": {
+    "bytes_median": 561.0,
+    "colmedian_p50": 1.0018328828349132,
+    "colmedian_p95": 1.4685453894411231,
+    "colmedian_p99": 2.5936765693797064,
+    "colgmean_p95": 4.096097835875122
+   },
+   "ED_Bp_uint8": {
+    "bytes_median": 555.0,
+    "colmedian_p50": 1.0041801222876607,
+    "colmedian_p95": 3.5460974020587774,
+    "colmedian_p99": 20.19993540090359,
+    "colgmean_p95": 9.602413706428823
+   },
+   "quantile_uint8": {
+    "bytes_median": 561.0,
+    "colmedian_p50": 1.0013044355633436,
+    "colmedian_p95": 1.4354381428508813,
+    "colmedian_p99": 2.6360382767695665,
+    "colgmean_p95": 3.2067590444590137
+   },
+   "directfit_uint8": {
+    "bytes_median": 561.0,
+    "colmedian_p50": 1.0005974210436617,
+    "colmedian_p95": 1.3878854032770707,
+    "colmedian_p99": 2.2762553197954087,
+    "colgmean_p95": 2.6146222544827142
+   },
+   "directfit_vs_EWBp_float32_p95_winrate": 0.6428571428571429,
+   "quantile_vs_EWBp_float32_p95_winrate": 0.40476190476190477,
+   "directfit_vs_EWBp_uint8_p95_winrate": 0.8095238095238095,
+   "quantile_vs_EWBp_uint8_p95_winrate": 0.7142857142857143
+  },
+  "128": {
+   "EW_B": {
+    "bytes_median": 565.0,
+    "colmedian_p50": 1.0017256691717833,
+    "colmedian_p95": 1.445648764969059,
+    "colmedian_p99": 2.5319937509871817,
+    "colgmean_p95": 3.947910102818909
+   },
+   "EW_Bp_float32": {
+    "bytes_median": 2525.0,
+    "colmedian_p50": 1.0004362183927098,
+    "colmedian_p95": 1.402953928428349,
+    "colmedian_p99": 2.274570249550303,
+    "colgmean_p95": 3.167333620235254
+   },
+   "ED_Bp_float32": {
+    "bytes_median": 2517.0,
+    "colmedian_p50": 1.0007596872276063,
+    "colmedian_p95": 1.9082564500137584,
+    "colmedian_p99": 9.227498546027626,
+    "colgmean_p95": 5.930927283826957
+   },
+   "quantile_float32": {
+    "bytes_median": 2525.0,
+    "colmedian_p50": 1.000672879022152,
+    "colmedian_p95": 1.4346293742999117,
+    "colmedian_p99": 2.4108894952469235,
+    "colgmean_p95": 2.6581679560855695
+   },
+   "directfit_float32": {
+    "bytes_median": 2525.0,
+    "colmedian_p50": 1.0002895375345848,
+    "colmedian_p95": 1.3281629451733568,
+    "colmedian_p99": 2.208472341975155,
+    "colgmean_p95": 2.2117105425712014
+   },
+   "EW_Bp_uint8": {
+    "bytes_median": 1055.0,
+    "colmedian_p50": 1.0010061054289943,
+    "colmedian_p95": 1.4155202178714226,
+    "colmedian_p99": 2.442668064149328,
+    "colgmean_p95": 3.553289338402922
+   },
+   "ED_Bp_uint8": {
+    "bytes_median": 1047.0,
+    "colmedian_p50": 1.0017137108514493,
+    "colmedian_p95": 2.219870612585509,
+    "colmedian_p99": 12.557583677624866,
+    "colgmean_p95": 7.379572354056575
+   },
+   "quantile_uint8": {
+    "bytes_median": 1055.0,
+    "colmedian_p50": 1.000695862879112,
+    "colmedian_p95": 1.4320508842075952,
+    "colmedian_p99": 2.4008896695474817,
+    "colgmean_p95": 2.6834036396086005
+   },
+   "directfit_uint8": {
+    "bytes_median": 1055.0,
+    "colmedian_p50": 1.0003681267161166,
+    "colmedian_p95": 1.3262574784260048,
+    "colmedian_p99": 2.1969428366342605,
+    "colgmean_p95": 2.3537849720796937
+   },
+   "directfit_vs_EWBp_float32_p95_winrate": 0.6428571428571429,
+   "quantile_vs_EWBp_float32_p95_winrate": 0.2619047619047619,
+   "directfit_vs_EWBp_uint8_p95_winrate": 0.8809523809523809,
+   "quantile_vs_EWBp_uint8_p95_winrate": 0.5238095238095238
+  }
+ }
+}

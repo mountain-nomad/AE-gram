@@ -1,0 +1,27 @@
+# Base training configuration (CPU). Override with --set key=value.
+name: base
+corpus: corpus/main_v4          # training shards (seed 1); v4 = v3 + data anchors
+corpus_seed: 1
+n_train: 100000              # corpus scaling ladder: 100k -> 300k -> 1M
+val_corpus: corpus/val_v4       # bucket-level validation (loss tracking only)
+n_val: 20000
+valset: corpus/valset_v3.pkl   # end-to-end selection set (q-error)
+valset_seeds: [0, 1]
+exclude: []                  # held-out column families (leave-family-out runs)
+model: free                  # free (gap head) | qres (quantile-residual)
+atoms: true                  # qres: atom features (J, unit width, multiplicity)
+rho: 0.0                     # qres: weight of the L1 correction penalty
+gamma: 10.0                  # qres: x-corrections cost (1 + gamma * J)
+anchor_mu: 0.0               # weight of the data-anchored loss (0 = grid-only loss, as in v1-v3 runs)
+K: 32                        # ECDF points fed to the encoder (32|64|128|256)
+M: 129                       # target grid points (129|257|513)
+hidden: [128, 128]
+lam: 0.3                     # weight of the range log-ratio surrogate
+target: population           # population (denoising) | input (plain AE ablation)
+raw_n: false                 # ablation: raw n instead of n_eff
+lr: 0.002
+batch: 512
+epochs: 40
+patience: 8
+seed: 0
+threads: 6

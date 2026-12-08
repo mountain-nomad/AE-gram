@@ -1,0 +1,7 @@
+=== qresR_K32_a1_r0.1 14:56:10
+epoch 39 loss=0.28251 val_l1=0.05484 val_range=0.2053 corr=0.2135 anc=0.1375 e2e gm_p95=3.1695 [smooth=2.001 atomic=14.290 intlike=2.398] pooled_p95=2.919 p99=37.21 (14s) *
+=== qresR_K32_a1_r0.03_s1 15:05:09
+epoch 39 loss=0.26807 val_l1=0.05385 val_range=0.2183 corr=0.2917 anc=0.1346 e2e gm_p95=3.0810 [smooth=1.957 atomic=13.442 intlike=2.369] pooled_p95=2.877 p99=37.00 (11s) *
+=== qresR_K32_a1_r0.03_s2 15:12:50
+epoch 18 loss=0.28965 val_l1=0.05490 val_range=0.2216 corr=0.2895 anc=0.1400 e2e gm_p95=3.1724 [smooth=1.982 atomic=14.774 intlike=2.388] pooled_p95=2.938 p99=38.83 (4s) *
+=== done 15:17:32

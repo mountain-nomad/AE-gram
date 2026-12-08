@@ -1,0 +1,19 @@
+=== qresR_K32_a1_r0 14:22:36
+epoch 15 loss=0.26883 val_l1=0.05429 val_range=0.2059 corr=0.7605 anc=0.1418 e2e gm_p95=3.1728 [smooth=1.952 atomic=15.255 intlike=2.411] pooled_p95=2.937 p99=41.00 (8s) *
+epoch 16 loss=0.26922 val_l1=0.05399 val_range=0.2022 corr=0.6831 anc=0.1402 e2e gm_p95=3.1671 [smooth=1.969 atomic=14.987 intlike=2.377] pooled_p95=2.914 p99=38.40 (6s) *
+=== qresR_K32_a1_r0.03 14:29:19
+epoch 38 loss=0.26192 val_l1=0.05237 val_range=0.1932 corr=0.3011 anc=0.1349 e2e gm_p95=3.0687 [smooth=1.961 atomic=13.139 intlike=2.366] pooled_p95=2.853 p99=37.00 (10s) *
+epoch 40 loss=0.26376 val_l1=0.05273 val_range=0.2081 corr=0.2926 anc=0.1344 e2e gm_p95=3.0687 [smooth=1.966 atomic=13.048 intlike=2.367] pooled_p95=2.850 p99=37.00 (8s) *
+=== qresR_K128_a1_r0.03 14:35:03
+epoch 7 loss=0.29844 val_l1=0.05694 val_range=0.2143 corr=0.3101 anc=0.1416 e2e gm_p95=3.2152 [smooth=1.990 atomic=15.379 intlike=2.415] pooled_p95=2.938 p99=39.05 (8s) *
+epoch 8 loss=0.29314 val_l1=0.05669 val_range=0.2397 corr=0.2807 anc=0.1410 e2e gm_p95=3.1776 [smooth=2.010 atomic=14.114 intlike=2.426] pooled_p95=2.934 p99=36.00 (5s) *
+=== qresR_K32_a0_r0.03 14:37:31
+epoch 10 loss=0.29313 val_l1=0.05749 val_range=0.2265 corr=0.2897 anc=0.1430 e2e gm_p95=3.1643 [smooth=2.017 atomic=13.874 intlike=2.397] pooled_p95=2.908 p99=36.44 (10s) *
+epoch 15 loss=0.28161 val_l1=0.05551 val_range=0.2067 corr=0.3324 anc=0.1434 e2e gm_p95=3.1495 [smooth=1.990 atomic=14.213 intlike=2.375] pooled_p95=2.918 p99=37.00 (11s) *
+=== qresR_K32_a1_r0.03_drop 14:41:55
+epoch 38 loss=0.22274 val_l1=0.05379 val_range=0.2003 corr=0.2996 anc=0.1371 e2e gm_p95=3.1064 [smooth=1.957 atomic=14.045 intlike=2.357] pooled_p95=2.879 p99=36.44 (12s) *
+epoch 39 loss=0.22378 val_l1=0.05375 val_range=0.2049 corr=0.2929 anc=0.1378 e2e gm_p95=3.0982 [smooth=1.964 atomic=13.774 intlike=2.351] pooled_p95=2.869 p99=36.44 (10s) *
+=== freeAR_K32 14:49:09
+epoch 36 loss=0.25245 val_l1=0.05186 val_range=0.1827 corr=0.0000 anc=0.1393 e2e gm_p95=3.1402 [smooth=1.941 atomic=15.170 intlike=2.346] pooled_p95=2.890 p99=39.22 (10s) *
+epoch 37 loss=0.25262 val_l1=0.05179 val_range=0.1825 corr=0.0000 anc=0.1391 e2e gm_p95=3.1384 [smooth=1.940 atomic=15.143 intlike=2.345] pooled_p95=2.890 p99=39.16 (10s) *
+=== done 14:56:10

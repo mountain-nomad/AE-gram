@@ -1,0 +1,29 @@
+{
+ "name": "res_K32_M129",
+ "corpus": "corpus/main_v2",
+ "corpus_seed": 1,
+ "n_train": 100000,
+ "val_corpus": "corpus/val_v2",
+ "n_val": 20000,
+ "valset": "corpus/valset_v2.pkl",
+ "valset_seeds": [
+  0,
+  1
+ ],
+ "exclude": [],
+ "K": 32,
+ "M": 129,
+ "hidden": [
+  128,
+  128
+ ],
+ "lam": 0.3,
+ "target": "population",
+ "raw_n": false,
+ "lr": 0.002,
+ "batch": 512,
+ "epochs": 40,
+ "patience": 8,
+ "seed": 0,
+ "threads": 5
+}

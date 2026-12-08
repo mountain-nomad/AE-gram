@@ -1,0 +1,13 @@
+normal float64
+spiky float64
+lattice int64
+zipf_int int64
+sorted_keys int64
+ew done
+quantile done
+shrink:0.1 done
+enc:free128=runs/res_K128_M513 done
+routed:free128=runs/res_K128_M513:0.5:2:None:None done
+enc:qres=runs/qresR_K32_a1_r0.03 done
+routed:qres=runs/qresR_K32_a1_r0.03:0.5:2:None:None done
+directfit done
