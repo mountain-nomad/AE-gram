@@ -28,6 +28,22 @@ pip install /path/to/AE-gram            # or: pip install "git+file:///path/to/A
 pip install "/path/to/AE-gram[fast]"    # optional Numba kernels (FastEstimator)
 ```
 
+To verify an install (run it with the installed package, not the source tree):
+
+```
+python -I /path/to/AE-gram/scripts/handoff_check.py
+```
+
+The script checks a fixture generated in the development environment:
+* model loading and sha256 checks;
+* the low-level pipeline gives the same result as `build`;
+* every precision, and serialization round-trips;
+* int64/uint64 columns;
+* that torch is absent;
+* the Numba kernels, if numba is installed.
+
+It prints `HANDOFF CHECK: PASS`.
+
 ## Bundled frozen models (tag `weights-v1`)
 
 | name | what | use |
