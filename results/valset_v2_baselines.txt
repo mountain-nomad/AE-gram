@@ -1,0 +1,4 @@
+EW-classical       gm_p95=6.0803 gm_p99=18.898 pooled_p50=1.0349 p95=6.891 p99=683.01 (2s)
+quantile           gm_p95=3.4155 gm_p99=13.111 pooled_p50=1.0266 p95=3.000 p99=45.43 (4s)
+shrink_k1          gm_p95=3.6060 gm_p99=13.013 pooled_p50=1.0266 p95=3.000 p99=69.05 (7s)
+shrink_k3          gm_p95=3.7588 gm_p99=13.317 pooled_p50=1.0267 p95=3.000 p99=82.36 (10s)

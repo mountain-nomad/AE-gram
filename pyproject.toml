@@ -1,0 +1,41 @@
+[project]
+name = "aegram"
+version = "1.0.0"
+description = "AE-gram: equi-width histograms enriched with pretrained piecewise-linear intra-bucket CDF shapes for 1D range selectivity estimation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+fast = ["numba>=0.60"]
+
+[build-system]
+requires = ["poetry-core>=2.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [{ include = "aegram", from = "src" }]
+
+[[tool.poetry.source]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+priority = "explicit"
+
+[tool.poetry.group.train]
+optional = true
+
+[tool.poetry.group.train.dependencies]
+torch = { version = ">=2.4", source = "pytorch-cpu" }
+pyyaml = ">=6.0"
+scipy = ">=1.13"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8.0"
+scipy = ">=1.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

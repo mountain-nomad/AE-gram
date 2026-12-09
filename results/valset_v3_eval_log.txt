@@ -1,0 +1,66 @@
+ew: 0s
+quantile_grid: 1s
+quantile: 1s
+directfit: 528s
+shrink_k0.1: 1s
+shrink_k0.3: 1s
+shrink_k1: 1s
+shrink_k3: 0s
+enc:res_K128_M513: 1s
+enc:res_K256_M129: 1s
+enc:res_K32_M129: 1s
+gm_p95                    all
+(n items)                 168
+ew                      6.080
+quantile_grid           3.276
+quantile                3.270
+directfit               3.430
+shrink_k0.1             3.290
+shrink_k0.3             3.357
+shrink_k1               3.477
+shrink_k3               3.671
+enc:res_K128_M513       3.898
+enc:res_K256_M129       3.891
+enc:res_K32_M129        4.084
+
+gm_p95 by group        atomic    intlike     smooth
+(n items)                  36         36         96
+ew                    211.957      2.389      2.279
+quantile_grid          14.660      2.491      2.069
+quantile               14.558      2.487      2.070
+directfit              11.381      3.181      2.250
+shrink_k0.1            15.098      2.479      2.067
+shrink_k0.3            16.808      2.466      2.060
+shrink_k1              20.358      2.435      2.049
+shrink_k3              27.291      2.397      2.030
+enc:res_K128_M513      42.179      2.337      1.933
+enc:res_K256_M129      41.404      2.344      1.938
+enc:res_K32_M129       51.047      2.348      1.950
+
+gm_p95 by f             0.003       0.03        1.0
+(n items)                  56         56         56
+ew                      8.444      5.352      4.974
+quantile_grid           5.089      2.807      2.460
+quantile                5.064      2.807      2.459
+directfit               7.016      2.728      2.109
+shrink_k0.1             5.181      2.797      2.459
+shrink_k0.3             5.466      2.814      2.459
+shrink_k1               5.977      2.861      2.459
+shrink_k3               6.649      3.026      2.459
+enc:res_K128_M513       5.755      3.389      3.037
+enc:res_K256_M129       5.811      3.311      3.061
+enc:res_K32_M129        6.086      3.460      3.235
+
+gm_p99 by group        atomic    intlike     smooth
+(n items)                  36         36         96
+ew                   1103.204      5.056      6.742
+quantile_grid         269.995      5.416      5.606
+quantile              259.945      5.415      5.602
+directfit             558.996     10.524      7.716
+shrink_k0.1           249.689      5.385      5.568
+shrink_k0.3           253.580      5.342      5.536
+shrink_k1             279.366      5.255      5.482
+shrink_k3             329.152      5.121      5.449
+enc:res_K128_M513     424.828      5.070      5.365
+enc:res_K256_M129     468.284      5.057      5.306
+enc:res_K32_M129      536.267      5.107      5.656

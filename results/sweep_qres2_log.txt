@@ -1,0 +1,7 @@
+=== qresA_K32_a1_r0 14:05:49
+epoch 0 (quantile) val_e2e gm_p95=3.2698 pooled_p95=2.978
+=== qresA_K32_a1_r0.03 14:12:18
+epoch 0 (quantile) val_e2e gm_p95=3.2698 pooled_p95=2.978
+=== qresA_K32_a1_r0.1 14:17:18
+epoch 0 (quantile) val_e2e gm_p95=3.2698 pooled_p95=2.978
+=== qresA_K32_a1_r0.03_g100 14:21:17

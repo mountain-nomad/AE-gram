@@ -1,0 +1,4 @@
+data: train=100000 val=20000 valset_items=168 (8s)
+epoch 0 (quantile) val_e2e gm_p95=3.2698 pooled_p95=2.978
+epoch 1 loss=0.34170 val_l1=0.06468 val_range=0.2620 corr=0.4312 anc=0.1542 e2e gm_p95=3.7405 pooled_p95=3.000 p99=62.58 (18s)
+epoch 2 loss=0.32772 val_l1=0.06206 val_range=0.2580 corr=0.6126 anc=0.1473 e2e gm_p95=3.9075 pooled_p95=3.108 p99=86.88 (6s)

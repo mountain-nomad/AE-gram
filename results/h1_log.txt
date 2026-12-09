@@ -1,0 +1,122 @@
+uniform         seed=0 done (21s)
+uniform         seed=1 done (43s)
+uniform         seed=2 done (64s)
+normal          seed=0 done (85s)
+normal          seed=1 done (106s)
+normal          seed=2 done (126s)
+lognormal       seed=0 done (141s)
+lognormal       seed=1 done (159s)
+lognormal       seed=2 done (180s)
+exponential     seed=0 done (202s)
+exponential     seed=1 done (225s)
+exponential     seed=2 done (249s)
+gmm             seed=0 done (266s)
+gmm             seed=1 done (289s)
+gmm             seed=2 done (314s)
+uniform_gaps    seed=0 done (337s)
+uniform_gaps    seed=1 done (352s)
+uniform_gaps    seed=2 done (375s)
+piecewise       seed=0 done (401s)
+piecewise       seed=1 done (425s)
+piecewise       seed=2 done (452s)
+zipf_int        seed=0 done (475s)
+zipf_int        seed=1 done (496s)
+zipf_int        seed=2 done (512s)
+int_rounded     seed=0 done (535s)
+int_rounded     seed=1 done (559s)
+int_rounded     seed=2 done (577s)
+lattice         seed=0 done (589s)
+lattice         seed=1 done (599s)
+lattice         seed=2 done (609s)
+sorted_keys     seed=0 done (628s)
+sorted_keys     seed=1 done (648s)
+sorted_keys     seed=2 done (668s)
+heavy_tail      seed=0 done (692s)
+heavy_tail      seed=1 done (702s)
+heavy_tail      seed=2 done (726s)
+spiky           seed=0 done (750s)
+spiky           seed=1 done (773s)
+spiky           seed=2 done (798s)
+periodic_dates  seed=0 done (820s)
+periodic_dates  seed=1 done (840s)
+periodic_dates  seed=2 done (863s)
+
+=== B = 8 ===
+method                   bytes     p50     p95      p99  gm_p95
+EW_B                        85   1.104   2.485     5.17   8.825
+EW_Bp_float32              213   1.010   1.696     2.97   5.330
+ED_Bp_float32              207   1.024   4.919    34.47  15.448
+quantile_float32           213   1.019   1.821     3.77   5.452
+directfit_float32          213   1.007   1.497     2.69   4.493
+EW_Bp_uint8                117   1.037   2.269     3.48   6.862
+ED_Bp_uint8                111   1.143   8.363    70.18  21.766
+quantile_uint8             117   1.019   1.821     3.71   5.458
+directfit_uint8            117   1.007   1.493     2.70   4.476
+  directfit_vs_EWBp_float32_p95_winrate: 0.48
+  quantile_vs_EWBp_float32_p95_winrate: 0.24
+  directfit_vs_EWBp_uint8_p95_winrate: 0.90
+  quantile_vs_EWBp_uint8_p95_winrate: 0.67
+
+=== B = 16 ===
+method                   bytes     p50     p95      p99  gm_p95
+EW_B                       117   1.037   2.063     3.48   6.825
+EW_Bp_float32              373   1.003   1.547     2.80   4.451
+ED_Bp_float32              363   1.008   4.642    30.02  11.558
+quantile_float32           373   1.007   1.718     3.19   4.389
+directfit_float32          373   1.003   1.449     2.62   3.399
+EW_Bp_uint8                181   1.015   1.776     3.10   5.608
+ED_Bp_uint8                171   1.038   5.918    39.76  16.773
+quantile_uint8             181   1.007   1.716     3.17   4.576
+directfit_uint8            181   1.003   1.450     2.61   3.447
+  directfit_vs_EWBp_float32_p95_winrate: 0.71
+  quantile_vs_EWBp_float32_p95_winrate: 0.33
+  directfit_vs_EWBp_uint8_p95_winrate: 0.86
+  quantile_vs_EWBp_uint8_p95_winrate: 0.64
+
+=== B = 32 ===
+method                   bytes     p50     p95      p99  gm_p95
+EW_B                       181   1.011   1.685     3.07   5.481
+EW_Bp_float32              693   1.001   1.438     2.49   3.923
+ED_Bp_float32              687   1.003   2.923    15.58   8.741
+quantile_float32           693   1.003   1.569     2.79   3.509
+directfit_float32          693   1.001   1.433     2.46   2.835
+EW_Bp_uint8                309   1.004   1.588     2.75   4.666
+ED_Bp_uint8                303   1.012   4.445    27.76  12.471
+quantile_uint8             309   1.003   1.564     2.78   3.781
+directfit_uint8            309   1.001   1.429     2.45   2.869
+  directfit_vs_EWBp_float32_p95_winrate: 0.67
+  quantile_vs_EWBp_float32_p95_winrate: 0.40
+  directfit_vs_EWBp_uint8_p95_winrate: 0.86
+  quantile_vs_EWBp_uint8_p95_winrate: 0.81
+
+=== B = 64 ===
+method                   bytes     p50     p95      p99  gm_p95
+EW_B                       309   1.004   1.567     2.78   4.557
+EW_Bp_float32             1317   1.001   1.414     2.45   3.484
+ED_Bp_float32             1311   1.001   2.140    11.28   7.075
+quantile_float32          1317   1.001   1.436     2.61   2.977
+directfit_float32         1317   1.001   1.387     2.29   2.652
+EW_Bp_uint8                561   1.002   1.469     2.59   4.096
+ED_Bp_uint8                555   1.004   3.546    20.20   9.602
+quantile_uint8             561   1.001   1.435     2.64   3.207
+directfit_uint8            561   1.001   1.388     2.28   2.615
+  directfit_vs_EWBp_float32_p95_winrate: 0.64
+  quantile_vs_EWBp_float32_p95_winrate: 0.40
+  directfit_vs_EWBp_uint8_p95_winrate: 0.81
+  quantile_vs_EWBp_uint8_p95_winrate: 0.71
+
+=== B = 128 ===
+method                   bytes     p50     p95      p99  gm_p95
+EW_B                       565   1.002   1.446     2.53   3.948
+EW_Bp_float32             2525   1.000   1.403     2.27   3.167
+ED_Bp_float32             2517   1.001   1.908     9.23   5.931
+quantile_float32          2525   1.001   1.435     2.41   2.658
+directfit_float32         2525   1.000   1.328     2.21   2.212
+EW_Bp_uint8               1055   1.001   1.416     2.44   3.553
+ED_Bp_uint8               1047   1.002   2.220    12.56   7.380
+quantile_uint8            1055   1.001   1.432     2.40   2.683
+directfit_uint8           1055   1.000   1.326     2.20   2.354
+  directfit_vs_EWBp_float32_p95_winrate: 0.64
+  quantile_vs_EWBp_float32_p95_winrate: 0.26
+  directfit_vs_EWBp_uint8_p95_winrate: 0.88
+  quantile_vs_EWBp_uint8_p95_winrate: 0.52

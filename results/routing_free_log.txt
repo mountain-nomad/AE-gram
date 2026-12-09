@@ -1,0 +1,22 @@
+runs/res_K128_M513: 550 rules in 348s; inner only 3.8979, all quantile 3.2698
+  tau_j=0.5 m_min=2 u_min=None n_min=None gm_p95=3.1321 gm_p99=12.137 routed=0.119
+  tau_j=0.5 m_min=4 u_min=None n_min=None gm_p95=3.1339 gm_p99=12.164 routed=0.105
+  tau_j=0.02 m_min=4 u_min=None n_min=None gm_p95=3.1344 gm_p99=12.119 routed=0.206
+  tau_j=0.5 m_min=2 u_min=0.0625 n_min=None gm_p95=3.1353 gm_p99=12.149 routed=0.144
+  tau_j=0.5 m_min=2 u_min=0.25 n_min=None gm_p95=3.1355 gm_p99=12.137 routed=0.125
+  tau_j=0.2 m_min=4 u_min=None n_min=None gm_p95=3.1360 gm_p99=12.092 routed=0.139
+  tau_j=0.3 m_min=4 u_min=None n_min=None gm_p95=3.1366 gm_p99=12.088 routed=0.129
+  tau_j=0.02 m_min=4 u_min=0.0625 n_min=None gm_p95=3.1369 gm_p99=12.129 routed=0.229
+  tau_j=0.5 m_min=4 u_min=0.0625 n_min=None gm_p95=3.1372 gm_p99=12.177 routed=0.137
+  tau_j=0.5 m_min=4 u_min=0.25 n_min=None gm_p95=3.1373 gm_p99=12.164 routed=0.116
+runs/res_K32_M129: 550 rules in 243s; inner only 4.0843, all quantile 3.2698
+  tau_j=0.02 m_min=4 u_min=None n_min=None gm_p95=3.1825 gm_p99=12.642 routed=0.206
+  tau_j=0.2 m_min=4 u_min=None n_min=None gm_p95=3.1834 gm_p99=12.614 routed=0.139
+  tau_j=0.3 m_min=4 u_min=None n_min=None gm_p95=3.1839 gm_p99=12.608 routed=0.129
+  tau_j=0.05 m_min=4 u_min=None n_min=None gm_p95=3.1844 gm_p99=12.620 routed=0.181
+  tau_j=0.02 m_min=4 u_min=0.0625 n_min=None gm_p95=3.1847 gm_p99=12.646 routed=0.229
+  tau_j=0.02 m_min=4 u_min=0.25 n_min=None gm_p95=3.1859 gm_p99=12.642 routed=0.217
+  tau_j=0.1 m_min=4 u_min=None n_min=None gm_p95=3.1861 gm_p99=12.622 routed=0.159
+  tau_j=0.2 m_min=4 u_min=None n_min=30000.0 gm_p95=3.1864 gm_p99=12.656 routed=0.419
+  tau_j=0.2 m_min=4 u_min=None n_min=1000000.0 gm_p95=3.1864 gm_p99=12.656 routed=0.419
+  tau_j=0.2 m_min=4 u_min=0.0625 n_min=None gm_p95=3.1864 gm_p99=12.620 routed=0.169

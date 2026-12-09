@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+# large, regenerable artifacts (rebuild commands: results/RUNS.md)
+data/
+corpus/
+# results/ and runs/ are tracked: experiment outputs, configs, seeds, checkpoints

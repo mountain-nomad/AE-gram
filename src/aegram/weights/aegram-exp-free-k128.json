@@ -1,0 +1,134 @@
+{
+ "name": "aegram-exp-free-k128",
+ "format_version": 1,
+ "created": "2026-12-08T19:58:36+00:00",
+ "encoder_type": "free",
+ "architecture": {
+  "type": "mlp",
+  "hidden": [
+   128,
+   128
+  ],
+  "activation": "gelu_tanh",
+  "head": "softmax gaps: dx = d + (1-3d) softmax(o[0:3]); dy = softmax(o[3:6])",
+  "n_parameters": 34054
+ },
+ "min_knot_gap": 0.00392156862745098,
+ "features": {
+  "K": 128,
+  "grid": "midpoints (k+0.5)/K, k=0..K-1",
+  "ecdf": "right-continuous; integer columns spread each value uniformly over [v, v+1)",
+  "inputs": "[F_hat(g_k) - g_k for k in 0..K-1] + [log(n_eff)/log(N_EFF_MAX), 1/sqrt(n_eff)]",
+  "n_eff": "n / (1 - f), f = sample rows / table rows; f >= 1 -> N_EFF_MAX; clipped to [1, N_EFF_MAX]",
+  "N_EFF_MAX": 1000000.0,
+  "n_features": 130
+ },
+ "weights_sha256": "3d3efa4dccf406ccfe93dd292ccee8ed5d0a172b159c9b9d1859f558aa3b4821",
+ "training": {
+  "config": {
+   "name": "res_K128_M513",
+   "corpus": "corpus/main_v2",
+   "corpus_seed": 1,
+   "n_train": 100000,
+   "val_corpus": "corpus/val_v2",
+   "n_val": 20000,
+   "valset": "corpus/valset_v2.pkl",
+   "valset_seeds": [
+    0,
+    1
+   ],
+   "exclude": [],
+   "K": 128,
+   "M": 513,
+   "hidden": [
+    128,
+    128
+   ],
+   "lam": 0.3,
+   "target": "population",
+   "raw_n": false,
+   "lr": 0.002,
+   "batch": 512,
+   "epochs": 40,
+   "patience": 8,
+   "seed": 0,
+   "threads": 6
+  },
+  "config_hash": "fc7adf8b085aae97",
+  "best_epoch": 39,
+  "train_seconds": 443.556033372879,
+  "git_commit": "5626637341eac191b0adb423d79329c4341dcf84",
+  "data": "synthetic only (training/datagen)"
+ },
+ "validation": {
+  "best": {
+   "gm_p95": 3.8978655476445803,
+   "epoch": 39,
+   "gm_p99": 13.525572919449976,
+   "pooled_p50": 1.0239225525877145,
+   "pooled_p95": 3.058104068861095,
+   "pooled_p99": 113.01521251654373,
+   "mean_log_q": 0.2507809145017908
+  },
+  "epoch0_baseline": {
+   "gm_p95": 6.080333681110654,
+   "gm_p99": 18.898316196257017,
+   "pooled_p50": 1.0348817943357278,
+   "pooled_p95": 6.89136876456966,
+   "pooled_p99": 683.0072279990012,
+   "mean_log_q": 0.3613311049718939
+  }
+ },
+ "description": "Earlier free encoder (softmax-gap head, K = 128, grid-only objective, no anchors). Fails on atomic distributions; kept for ablations. Routed version on test: see docs/RESULTS.md.",
+ "status": "experimental ablation baseline (not for deployment)",
+ "scope": "Pretrained on synthetic data only. Validation set v3 and test set v1 use the same 14 synthetic distribution families as training (unseen seeds and samples): the reported results demonstrate in-distribution generalization, not generalization to unseen distribution families or to real-world datasets.",
+ "precision": {
+  "supported": [
+   "float32",
+   "float16",
+   "uint8"
+  ],
+  "note": "knots are stored at the histogram's param_dtype; the encoder itself runs in float64. uint8 is the memory-efficient candidate (4 shape bytes per non-empty bucket vs 8 for float16 and 16 for float32; small accuracy cost on test v1)."
+ },
+ "training_objective": "Grid hybrid loss only (L1 + 0.3 * range surrogate on a 513-point target grid), population targets; epoch selected on validation gm_p95 without routing.",
+ "selection": {
+  "validation_set": "corpus/valset_v3.pkl (168 histograms, seeds 0-1, base seed 777)",
+  "validation_v3_measured": {
+   "float32": {
+    "gm_p95_smooth": 1.9331652505654031,
+    "gm_p95_atomic": 42.178551296404834,
+    "gm_p95_intlike": 2.3373103389990906,
+    "gm_p95": 3.897865543137247,
+    "gm_p99": 13.52557295964184,
+    "pooled_p50": 1.0239225520514088,
+    "pooled_p95": 3.058104068861095,
+    "pooled_p99": 113.01523387359008,
+    "mean_log_q": 0.25078091446722167
+   },
+   "uint8": {
+    "gm_p95_smooth": 1.9327641684221806,
+    "gm_p95_atomic": 42.28125812277219,
+    "gm_p95_intlike": 2.337616599395529,
+    "gm_p95": 3.899544594850124,
+    "gm_p99": 13.564377461952017,
+    "pooled_p50": 1.0239574442541863,
+    "pooled_p95": 3.0454447491688974,
+    "pooled_p99": 111.50913768115993,
+    "mean_log_q": 0.2508400410462726
+   }
+  },
+  "protocol": "results/test_v1_preregistration.md"
+ },
+ "test_v1": {
+  "float32": {
+   "gm_p95": 7.726335985442737,
+   "gm_p99": 27.494579921840714,
+   "gm_p95_smooth": 3.020169546877329,
+   "gm_p95_atomic": 232.03635711545684,
+   "gm_p95_intlike": 3.149467875491971,
+   "n_histograms": 504,
+   "mean_bytes": 1612.3650793650793
+  }
+ },
+ "results": "docs/RESULTS.md"
+}

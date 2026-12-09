@@ -1,0 +1,9 @@
+enc:qres=runs/qresR_K32_a1_r0.03: 6s
+routed:qres=runs/qresR_K32_a1_r0.03:0.5:2:None:None: 6s
+enc:qres_s1=runs/qresR_K32_a1_r0.03_s1: 6s
+enc:qres_s2=runs/qresR_K32_a1_r0.03_s2: 5s
+routed:qres_s1=runs/qresR_K32_a1_r0.03_s1:0.5:2:None:None: 6s
+routed:qres_s2=runs/qresR_K32_a1_r0.03_s2:0.5:2:None:None: 6s
+enc:qres=runs/qresR_K32_a1_r0.03@u8: 6s
+routed:free128=runs/res_K128_M513:0.5:2:None:None@u8: 6s
+routed:qres=runs/qresR_K32_a1_r0.03:0.5:2:None:None@u8: 6s

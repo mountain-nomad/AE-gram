@@ -1,0 +1,33 @@
+{
+ "name": "qres_K32_M129_a1_r0.03",
+ "corpus": "corpus/main_v3",
+ "corpus_seed": 1,
+ "n_train": 100000,
+ "val_corpus": "corpus/val_v3",
+ "n_val": 20000,
+ "valset": "corpus/valset_v3.pkl",
+ "valset_seeds": [
+  0,
+  1
+ ],
+ "exclude": [],
+ "model": "qres",
+ "atoms": true,
+ "rho": 0.03,
+ "gamma": 10.0,
+ "K": 32,
+ "M": 129,
+ "hidden": [
+  128,
+  128
+ ],
+ "lam": 0.3,
+ "target": "population",
+ "raw_n": false,
+ "lr": 0.002,
+ "batch": 512,
+ "epochs": 40,
+ "patience": 8,
+ "seed": 0,
+ "threads": 6
+}

@@ -1,0 +1,161 @@
+{
+ "name": "aegram-v1",
+ "format_version": 1,
+ "created": "2026-12-08T19:58:31+00:00",
+ "encoder_type": "quantile_residual",
+ "architecture": {
+  "type": "mlp",
+  "hidden": [
+   128,
+   128
+  ],
+  "activation": "gelu_tanh",
+  "head": "knots = make_valid(q + tanh(o[0:4])), q = exact sample quantile knots",
+  "n_parameters": 22532
+ },
+ "min_knot_gap": 0.00392156862745098,
+ "features": {
+  "K": 32,
+  "grid": "midpoints (k+0.5)/K, k=0..K-1",
+  "ecdf": "right-continuous; integer columns spread each value uniformly over [v, v+1)",
+  "inputs": "[F_hat(g_k) - g_k for k in 0..K-1] + [log(n_eff)/log(N_EFF_MAX), 1/sqrt(n_eff)] + [x1 - 1/3, x2 - 2/3] + [log(dx_j)/log(MIN_KNOT_GAP), j=0..2] + [J, log1p(255 u)/log(256), min(log(J n)/log(N_EFF_MAX), 1)]",
+  "n_eff": "n / (1 - f), f = sample rows / table rows; f >= 1 -> N_EFF_MAX; clipped to [1, N_EFF_MAX]",
+  "N_EFF_MAX": 1000000.0,
+  "n_features": 42,
+  "type": "quantile_residual",
+  "base": "exact sample quantile knots make_valid([q(1/3), 1/3, q(2/3), 2/3]) (aegram.inputs)",
+  "atoms": "J = max share of one exact value in the bucket sample; u = 1/w (int) or 0 (float); n = raw sample rows in the bucket"
+ },
+ "weights_sha256": "6e361efbbffc95efb93c74cd0b8401f09d14e1fe6183eed2d53334af9843db0a",
+ "training": {
+  "config": {
+   "name": "qresR_K32_a1_r0.03",
+   "corpus": "corpus/main_v4",
+   "corpus_seed": 1,
+   "n_train": 100000,
+   "val_corpus": "corpus/val_v4",
+   "n_val": 20000,
+   "valset": "corpus/valset_v3.pkl",
+   "valset_seeds": [
+    0,
+    1
+   ],
+   "exclude": [],
+   "model": "qres",
+   "atoms": true,
+   "rho": 0.03,
+   "gamma": 10.0,
+   "anchor_mu": 1.0,
+   "K": 32,
+   "M": 129,
+   "hidden": [
+    128,
+    128
+   ],
+   "lam": 0.3,
+   "target": "population",
+   "raw_n": false,
+   "lr": 0.002,
+   "batch": 512,
+   "epochs": 40,
+   "patience": 8,
+   "seed": 0,
+   "threads": 6,
+   "select_routing": {
+    "tau_j": 0.5,
+    "m_min": 2
+   }
+  },
+  "config_hash": "971998b5284eded1",
+  "best_epoch": 40,
+  "train_seconds": 339.1542112827301,
+  "git_commit": "5626637341eac191b0adb423d79329c4341dcf84",
+  "data": "synthetic only (training/datagen)"
+ },
+ "validation": {
+  "best": {
+   "gm_p95": 3.068723158614868,
+   "epoch": 40,
+   "gm_p95_smooth": 1.9658656402997035,
+   "gm_p95_atomic": 13.047637094441383,
+   "gm_p95_intlike": 2.3666129110583967,
+   "gm_p99": 12.055022879075155,
+   "pooled_p50": 1.0249429636205594,
+   "pooled_p95": 2.849555774199184,
+   "pooled_p99": 37.0,
+   "mean_log_q": 0.22038084627152948
+  },
+  "epoch0_baseline": {
+   "gm_p95_smooth": 2.069639833657347,
+   "gm_p95_atomic": 14.557800151815684,
+   "gm_p95_intlike": 2.4865646480085672,
+   "gm_p95": 3.269772071451597,
+   "gm_p99": 12.656515620788293,
+   "pooled_p50": 1.0266226075093283,
+   "pooled_p95": 2.978444011072614,
+   "pooled_p99": 39.45297678895852,
+   "mean_log_q": 0.23069979955234607
+  }
+ },
+ "description": "Quantile-residual encoder (Option 2): exact sample quantile knots corrected by make_valid(q + tanh(MLP)); no routing.",
+ "status": "release (primary)",
+ "scope": "Pretrained on synthetic data only. Validation set v3 and test set v1 use the same 14 synthetic distribution families as training (unseen seeds and samples): the reported results demonstrate in-distribution generalization, not generalization to unseen distribution families or to real-world datasets.",
+ "precision": {
+  "supported": [
+   "float32",
+   "float16",
+   "uint8"
+  ],
+  "note": "knots are stored at the histogram's param_dtype; the encoder itself runs in float64. uint8 is the memory-efficient candidate (4 shape bytes per non-empty bucket vs 8 for float16 and 16 for float32; small accuracy cost on test v1)."
+ },
+ "training_objective": "Training objective (denoising: targets are population CDFs of the bucket): grid hybrid loss (L1 on the 129-point target grid + 0.3 * Huber log-ratio surrogate on grid ranges) + data-anchored terms (16 population values per bucket, inclusive/exclusive shares, one-sided and pairwise ranges; weight 1) + 0.03 * L1 correction penalty (x-corrections weighted by 1 + 10 J). Epoch selected on the validation end-to-end q-error (gm_p95) behind the router tau_j = 0.5, m_min = 2. Differs from the DirectFit baseline, which minimizes the grid hybrid objective per bucket against the sample (or full-data) ECDF, without data anchors, population targets or a correction penalty.",
+ "selection": {
+  "validation_set": "corpus/valset_v3.pkl (168 histograms, seeds 0-1, base seed 777)",
+  "validation_v3_measured": {
+   "float32": {
+    "gm_p95_smooth": 1.9658656402997035,
+    "gm_p95_atomic": 9.157800690532968,
+    "gm_p95_intlike": 2.354223273714566,
+    "gm_p95": 2.841350416813629,
+    "gm_p99": 12.392713187289816,
+    "pooled_p50": 1.0231174516763681,
+    "pooled_p95": 2.4390482987579243,
+    "pooled_p99": 29.659823421478546,
+    "mean_log_q": 0.20254364032209768
+   },
+   "uint8": {
+    "gm_p95_smooth": 1.9649973339990032,
+    "gm_p95_atomic": 11.118101232256217,
+    "gm_p95_intlike": 2.3560112456942113,
+    "gm_p95": 2.9616730913106393,
+    "gm_p99": 12.781447680796026,
+    "pooled_p50": 1.0230520134629284,
+    "pooled_p95": 2.4861478621900606,
+    "pooled_p99": 34.16453705232206,
+    "mean_log_q": 0.2065182228937502
+   }
+  },
+  "protocol": "results/test_v1_preregistration.md"
+ },
+ "test_v1": {
+  "float32": {
+   "gm_p95": 6.514066092875142,
+   "gm_p99": 27.528434152739848,
+   "gm_p95_smooth": 2.9782186014937024,
+   "gm_p95_atomic": 108.21982211092005,
+   "gm_p95_intlike": 3.1607179479525893,
+   "n_histograms": 504,
+   "mean_bytes": 1612.3650793650793
+  },
+  "uint8": {
+   "gm_p95": 6.654344300725803,
+   "gm_p99": 27.61425825775164,
+   "gm_p95_smooth": 2.9725036213933573,
+   "gm_p95_atomic": 120.19208479515773,
+   "gm_p95_intlike": 3.1595289220223184,
+   "n_histograms": 504,
+   "mean_bytes": 768.9603174603175
+  }
+ },
+ "results": "docs/RESULTS.md"
+}

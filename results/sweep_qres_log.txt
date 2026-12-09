@@ -1,0 +1,21 @@
+=== qres_K32_M129_a1_r0 13:49:59
+data: train=100000 val=20000 valset_items=168 (5s)
+epoch 0 (quantile) val_e2e gm_p95=3.2698 pooled_p95=2.978
+epoch 1 loss=0.16433 val_l1=0.06366 val_range=0.2604 corr=2.3193 e2e gm_p95=5.2372 pooled_p95=3.693 p99=264.52 (91s)
+epoch 2 loss=0.15411 val_l1=0.06125 val_range=0.2307 corr=2.4150 e2e gm_p95=4.6025 pooled_p95=3.552 p99=188.27 (86s)
+epoch 3 loss=0.13885 val_l1=0.06665 val_range=0.2828 corr=1.6626 e2e gm_p95=5.7548 pooled_p95=3.358 p99=465.78 (91s)
+epoch 4 loss=0.13761 val_l1=0.06325 val_range=0.2586 corr=1.4100 e2e gm_p95=5.1918 pooled_p95=3.591 p99=342.17 (94s)
+epoch 5 loss=0.12859 val_l1=0.05928 val_range=0.2248 corr=1.3532 e2e gm_p95=4.9328 pooled_p95=3.292 p99=255.59 (91s)
+epoch 6 loss=0.13056 val_l1=0.05938 val_range=0.2351 corr=1.4267 e2e gm_p95=5.8055 pooled_p95=3.640 p99=522.24 (87s)
+epoch 7 loss=0.13602 val_l1=0.05907 val_range=0.2265 corr=1.1771 e2e gm_p95=7.0732 pooled_p95=3.292 p99=5722.00 (66s)
+epoch 8 loss=0.14944 val_l1=0.06407 val_range=0.2553 corr=1.9189 e2e gm_p95=9.0645 pooled_p95=4.760 p99=9516.16 (12s)
+=== qres_K32_M129_a1_r0.03 14:00:34
+data: train=100000 val=20000 valset_items=168 (5s)
+epoch 0 (quantile) val_e2e gm_p95=3.2698 pooled_p95=2.978
+epoch 1 loss=0.17323 val_l1=0.06995 val_range=0.2716 corr=0.4655 e2e gm_p95=4.4231 pooled_p95=3.770 p99=159.24 (12s)
+epoch 2 loss=0.16936 val_l1=0.08141 val_range=0.3216 corr=0.3639 e2e gm_p95=6.8027 pooled_p95=4.000 p99=2203.55 (7s)
+epoch 3 loss=0.16916 val_l1=0.06540 val_range=0.2587 corr=0.3584 e2e gm_p95=5.7671 pooled_p95=3.227 p99=601.01 (9s)
+epoch 4 loss=0.14926 val_l1=0.06293 val_range=0.2396 corr=0.2607 e2e gm_p95=4.7208 pooled_p95=3.035 p99=181.68 (32s)
+epoch 5 loss=0.14254 val_l1=0.05990 val_range=0.2273 corr=0.2996 e2e gm_p95=3.8158 pooled_p95=3.000 p99=99.07 (33s)
+epoch 6 loss=0.15500 val_l1=0.06662 val_range=0.2775 corr=0.2302 e2e gm_p95=5.0669 pooled_p95=3.057 p99=476.04 (13s)
+epoch 7 loss=0.15008 val_l1=0.05863 val_range=0.2168 corr=0.3221 e2e gm_p95=5.3165 pooled_p95=3.275 p99=278.42 (11s)
